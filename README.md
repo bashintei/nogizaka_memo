@@ -1476,8 +1476,8 @@
 > > 金川紗耶(4期生)
 > > 
 > > > 前回メンバー(岩本蓮加)からの宿題: 今年一年をあらわす漢字は？
-> > <img src=./2026_nogiobi/20261130_1_nogiobi.png width="40%">
-> > <img src=./2026_nogiobi/20261130_2_nogiobi.png width="40%">
+> > <img src=./2026_nogiobi/20261130_nogiobi_1.png width="40%">
+> > <img src=./2026_nogiobi/20261130_nogiobi_2.png width="40%">
 >
 > 2026 年 12 月 01 日(火) 17:45 - 18:15
 >  
